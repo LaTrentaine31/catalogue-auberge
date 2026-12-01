@@ -1,0 +1,26 @@
+{
+  "le_symon": {
+    "image": "fonds/le_symon.webp",
+    "opacity": 0.6,
+    "position": "center 15%",
+    "size": "contain"
+  },
+  "latrentaine31": {
+    "image": "fonds/latrentaine31.webp",
+    "opacity": 0.57,
+    "position": "center 20%",
+    "size": "cover"
+  },
+  "absinnte": {
+    "image": "fonds/absinnte.webp",
+    "opacity": 0.38,
+    "position": "center 25%",
+    "size": "cover"
+  },
+  "pikendil": {
+    "image": "fonds/pikendil.webp",
+    "opacity": 0.57,
+    "position": "center 10%",
+    "size": "cover"
+  }
+}
