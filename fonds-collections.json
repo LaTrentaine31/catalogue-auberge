@@ -64,5 +64,29 @@
     "opacity": 0.55,
     "position": "center 15%",
     "size": "cover"
+  },
+  "chuinnocent": {
+    "image": "fonds/chuinnocent.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "mikawete": {
+    "image": "fonds/mikawete.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "wlitw77": {
+    "image": "fonds/wlitw77.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "univers": {
+    "image": "fonds/univers.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
   }
 }
