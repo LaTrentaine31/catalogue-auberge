@@ -66,25 +66,25 @@
     "size": "cover"
   },
   "chuinnocent": {
-    "image": "fonds/chuinnocent.webp",
+    "image": "chuinnocent.webp",
     "opacity": 0.48,
     "position": "center center",
     "size": "cover"
   },
   "mikawete": {
-    "image": "fonds/mikawete.webp",
+    "image": "mikawete.webp",
     "opacity": 0.48,
     "position": "center center",
     "size": "cover"
   },
   "wlitw77": {
-    "image": "fonds/wlitw77.webp",
+    "image": "wlitw77.webp",
     "opacity": 0.48,
     "position": "center center",
     "size": "cover"
   },
   "univers": {
-    "image": "fonds/univers.webp",
+    "image": "univers.webp",
     "opacity": 0.48,
     "position": "center center",
     "size": "cover"
