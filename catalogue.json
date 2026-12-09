@@ -1117,5 +1117,21 @@
     "rarity": "Rare",
     "stars": 2,
     "category": "ordinaire"
+  },
+  {
+    "id": "130",
+    "name": "Asko, l'oiseau maudit",
+    "image": "https://cdn.streamelements.com/uploads/01m9dzx0d5wm790m66nz7jp171.webp",
+    "rarity": "Légendaire signature",
+    "stars": 5,
+    "category": "ordinaire"
+  },
+  {
+    "id": "131",
+    "name": "WelSheft, seigneur du riff",
+    "image": "https://cdn.streamelements.com/uploads/01m9dzy8yx81n6s2vpysb3ks3j.webp",
+    "rarity": "Full Art",
+    "stars": 5,
+    "category": "ordinaire"
   }
 ]
