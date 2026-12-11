@@ -213,5 +213,50 @@
     "title": "Obtention : Absinte, la cavalière du Fiel",
     "description": "Carte offerte à absinnte.",
     "card": "157"
+  },
+  {
+    "id": "z:sagittaire",
+    "at": 1797014883317,
+    "category": "zodiaque",
+    "who": "kazehs",
+    "title": "Mystère résolu : Sagittaire",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "152"
+  },
+  {
+    "id": "clue:capricorne:1",
+    "at": 1797009716562,
+    "category": "zodiaque",
+    "who": "LaTrentaine31",
+    "title": "Indice astral découvert",
+    "description": "Nul ne peut écrire la dernière page avant la première, sauf celui qui transforme la fin en origine.",
+    "card": ""
+  },
+  {
+    "id": "clue:poissons:1",
+    "at": 1797010336315,
+    "category": "zodiaque",
+    "who": "Absinnte",
+    "title": "Indice astral découvert",
+    "description": "Je ne suis pas un passage. Ceux qui me confondent avec l'un d'eux ignorent la véritable nature de mon existence.",
+    "card": ""
+  },
+  {
+    "id": "clue:verseau:2",
+    "at": 1797008797664,
+    "category": "zodiaque",
+    "who": "mikawete",
+    "title": "Indice astral découvert",
+    "description": "Six furent les premiers à me posséder, au terme d'une seule victoire.",
+    "card": ""
+  },
+  {
+    "id": "astral:kazehs:1",
+    "at": 1797014883317,
+    "category": "distinction",
+    "who": "kazehs",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
   }
 ]
