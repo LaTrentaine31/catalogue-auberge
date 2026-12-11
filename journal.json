@@ -204,5 +204,14 @@
     "title": "Sceau Astral",
     "description": "",
     "card": ""
+  },
+  {
+    "id": "signature157:absinnte",
+    "at": 1797003640306,
+    "category": "distinction",
+    "who": "absinnte",
+    "title": "Obtention : Absinte, la cavalière du Fiel",
+    "description": "Carte offerte à absinnte.",
+    "card": "157"
   }
 ]
