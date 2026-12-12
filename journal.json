@@ -258,5 +258,50 @@
     "title": "Sceau Astral",
     "description": "",
     "card": ""
+  },
+  {
+    "id": "z:poissons",
+    "at": 1797095316659,
+    "category": "zodiaque",
+    "who": "pikendil",
+    "title": "Mystère résolu : Poissons",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "155"
+  },
+  {
+    "id": "astral:pikendil:2",
+    "at": 1797095316659,
+    "category": "distinction",
+    "who": "pikendil",
+    "title": "Sceau Astral Suprême",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "z:capricorne",
+    "at": 1797095494099,
+    "category": "zodiaque",
+    "who": "latrentaine31",
+    "title": "Mystère résolu : Capricorne",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "153"
+  },
+  {
+    "id": "astral:latrentaine31:1",
+    "at": 1797095494099,
+    "category": "distinction",
+    "who": "latrentaine31",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "archive:astrarque:premiere-recompense",
+    "at": "2026-12-12",
+    "category": "raid",
+    "who": "arlequinhs · LaTrentaine31 · Pikendil · rawend2278",
+    "title": "Première obtention : Terres Englouties",
+    "description": "Quatre participants récompensés après une victoire contre L’Astrarque. Heure exacte non enregistrée.",
+    "card": "terresenglouties"
   }
 ]
