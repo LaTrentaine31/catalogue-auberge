@@ -1141,5 +1141,14 @@
     "rarity": "Légendaire signature",
     "stars": 4,
     "category": "signature"
+  },
+  {
+    "id": "terresenglouties",
+    "name": "Terres Englouties",
+    "image": "https://cdn.streamelements.com/uploads/01m9kvqr9e1h699zx25aqzebqt.webp",
+    "rarity": "Absinte",
+    "category": "absinte",
+    "stars": 0,
+    "secret": true
   }
 ]
