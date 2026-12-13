@@ -26,7 +26,7 @@ function signature157Progress(u=''){const q=players[u]||{}, rows=[["#107 — Abs
 function detail(c){if(!c)return;if(c.astral){const d=$('detail');d.innerHTML=`<button id="close">Fermer ×</button><h2>${esc(c.name)}</h2><img src="${esc(c.image)}" alt="${esc(c.name)}"><p>${esc(c.availability)}</p><p>${c.originelle?'Unique · non échangeable · non sacrifiable':'Rare · échangeable · non fusionnable · non sacrifiable'}</p><p>${c.originelle?'Jouable exclusivement contre l’Astrarque : 2 000 ATQ · 1 800 PV. Hors Battle.':'Collection uniquement · hors combats et raids.'}</p>`;d.querySelector('#close').onclick=()=>d.close();d.showModal();return;}if(c.preview){const d=$('detail');d.innerHTML=`<button id="close">Fermer ×</button><h2>${esc(c.name)}</h2><img src="${esc(c.image)}" alt="${esc(c.name)}"><p>Anomalie · Prochainement</p>`;d.querySelector('#close').onclick=()=>d.close();d.showModal();return;}let d=$('detail'),h=holders(c),dups=h.filter(u=>qty(u,c)>1).sort((a,b)=>qty(b,c)-qty(a,c));d.innerHTML=`<button id="close">Fermer ×</button><h2>${esc(c.name)}</h2><img src="${esc(c.image)}" alt="${esc(c.name)}"><p>${c.rarity}${c.id==='117'?' · Fusion de l’Aventa exclusivement · non échangeable et indestructible':''} · ${copies(c)} exemplaire(s) · ${h.length} détenteur(s)</p>${user?`<p>Dans cette collection : ${qty(user,c)}</p>`:''}${c.id==='157'?signature157Progress():''}<h3>${c.category!=='ordinaire'?'Détenteurs (non échangeable)':'Collectionneurs avec doublons'}</h3><p>${(c.category!=='ordinaire'?h:dups).map(u=>`<a href="${link(u)}">${esc(u)}</a> (×${qty(u,c)})`).join(' · ')||'Aucun'}</p>`;d.querySelector('#close').onclick=()=>d.close();d.querySelectorAll('a').forEach(a=>a.onclick=()=>d.close());d.showModal()}
 // Native dialog handles Escape. Only clicks outside its bounds dismiss it.
 $('detail').addEventListener('click',e=>{const d=e.currentTarget,r=d.getBoundingClientRect();if(e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))d.close()});
-Promise.all(['catalogue.json','collections.json'].map(async f=>{let r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()})).then(([c,s])=>{cards=c.filter(x=>!x.preview).map(x=>x.secret&&!s.dimension?.discoveries?.[x.id]&&!Object.values(s.players).some(p=>p[x.id])?{...x,name:"?",image:"mystere.svg"}:x);previews=c.filter(x=>x.preview);players=s.players;snapshot=s;$('status').textContent='Dernière actualisation : '+new Date(s.updated).toLocaleString('fr-FR',{timeZone:'Europe/Paris'});window.addEventListener('hashchange',route);route()}).catch(()=>{$('status').textContent='Impossible de charger les données. Ouvrir le site via GitHub Pages ou un serveur local.'});
+Promise.all(['catalogue.json','collections.json'].map(async f=>{let r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f);return r.json()})).then(([c,s])=>{cards=c.filter(x=>!x.preview).map(x=>x.secret&&!s.dimension?.discoveries?.[x.id]&&!Object.values(s.players).some(p=>p[x.id])?{...x,name:"?",image:"mystere.svg"}:x);previews=c.filter(x=>x.preview);players=s.players;snapshot=s;initSecretXIII();$('status').textContent='Dernière actualisation : '+new Date(s.updated).toLocaleString('fr-FR',{timeZone:'Europe/Paris'});window.addEventListener('hashchange',route);route()}).catch(()=>{$('status').textContent='Impossible de charger les données. Ouvrir le site via GitHub Pages ou un serveur local.'});
 function renderCosmos(el){
  const get=id=>cards.find(c=>c.id===String(id)), own=id=>qty(user,get(id))>0;
  const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
@@ -157,9 +157,9 @@ function renderAstrarque(el){const c=cards.find(x=>x.id==='terresenglouties');if
 function renderAstrarqueGuide(el){el.insertAdjacentHTML('beforeend',`<section class="panel"><h3>L’Astrarque — Raid nº 6</h3><p><code>!boss 6</code> — invocation réservée au streamer et aux modérateurs.</p><p><code>!attaquer [numéro]</code> — uniquement #85 ou #144 à #155, si possédée. Une carte par joueur. Astrales originelles : 2 000 ATQ / 1 800 PV. Symon Absolu : 3 000 ATQ / 3 500 PV. Aucune perte de carte.</p><p>Après chaque victoire, un tirage collectif à 25 % attribue Terres Englouties à tous les participants qui ne la possèdent pas encore. En cas d’échec du tirage, personne ne reçoit la récompense.</p></section>`)}
 
 /* V6.3.3 — fragment secret du Grimoire */
-(function(){
+function initSecretXIII(){
  const heading=document.querySelector('body > header > h1');
- if(!heading)return;
+ if(!heading||heading.querySelector('[data-secret-xiii]'))return;
  const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
  let node;
  while((node=walker.nextNode())){
@@ -167,7 +167,7 @@ function renderAstrarqueGuide(el){el.insertAdjacentHTML('beforeend',`<section cl
   if(!match)continue;
   const offset=match.index+4;
   const letter=node.splitText(offset);letter.splitText(1);
-  const trigger=document.createElement('span');
+  const trigger=document.createElement('span');trigger.dataset.secretXiii='';
   letter.parentNode.insertBefore(trigger,letter);trigger.appendChild(letter);
   const ready=()=>Boolean((snapshot.zodiac||snapshot.dimension?.zodiac)?.clues?.['poissons:2']);
   const reveal=()=>{
@@ -183,9 +183,9 @@ function renderAstrarqueGuide(el){el.insertAdjacentHTML('beforeend',`<section cl
    dialog.append(title,fragment,info,close);if(!dialog.open)dialog.showModal();
   };
   trigger.addEventListener('click',reveal);
-  const sync=()=>{if(ready()){trigger.tabIndex=0;trigger.setAttribute('role','button');trigger.setAttribute('aria-label','O');}else{trigger.removeAttribute('tabindex');trigger.removeAttribute('role');trigger.removeAttribute('aria-label');}};
+  const sync=()=>{if(ready()){trigger.style.cursor='pointer';trigger.tabIndex=0;trigger.setAttribute('role','button');trigger.setAttribute('aria-label','O');}else{trigger.removeAttribute('tabindex');trigger.removeAttribute('role');trigger.removeAttribute('aria-label');}};
   trigger.addEventListener('keydown',e=>{if(ready()&&(e.key==='Enter'||e.key===' ')){e.preventDefault();reveal();}});
-  new MutationObserver(sync).observe(document.getElementById('status'),{childList:true,subtree:true,characterData:true});sync();
+  sync();
   break;
  }
-})();
+}
