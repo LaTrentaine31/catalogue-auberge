@@ -155,3 +155,37 @@ function renderZodiacRules(el){el.insertAdjacentHTML('beforeend',`<section class
 function renderTerres(el){el.insertAdjacentHTML('beforeend',`${extensionBack()}<section class="panel lore" id="extension-2"><img loading="lazy" src="terres-englouties.webp?v=631" alt="Extension II — Les Terres Englouties — Prochainement" style="display:block;width:100%;max-width:1280px;height:auto;margin:0 auto 1.5rem;mask-image:linear-gradient(to bottom,transparent,#000 4%,#000 94%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 4%,#000 94%,transparent)"><blockquote>Ce que les profondeurs ont englouti n’a pas nécessairement disparu.</blockquote><p>Au-delà des territoires connus de l’Auberge sommeille un monde oublié. Des civilisations disparues, des vestiges d’un autre âge et des secrets que les profondeurs gardent depuis des siècles.</p><p>Bientôt, les aventuriers de l’Auberge seront invités à explorer ces terres que nul ne pensait revoir.</p><p><strong>Actuellement en développement.</strong></p></section>`)}
 function renderAstrarque(el){const c=cards.find(x=>x.id==='terresenglouties');if(!c)return;const h=holders(c);el.insertAdjacentHTML('beforeend',`<article class="panel boss-entry boss-cosmic" style="--boss-color:#b9a2ff"><div class="boss-portrait"><img loading="lazy" src="https://cdn.streamelements.com/uploads/01m9kvqdc5j1jgx1sp70n91a7k.webp" alt="L’Astrarque"></div><div><p class="set-label">Boss 6 / 6</p><h3>L’Astrarque</h3><div class="boss-stats"><span><b>30 000</b> PV de base</span><span><b>750–1 100</b> dégâts</span><span><b>4</b> cibles max.</span><span><b>3–6</b> participants</span></div><p>Seules les douze Astrales originelles et le Symon Absolu peuvent participer. Six tours maximum, tentatives illimitées, aucune perte de carte.</p><p>Invocation par le streamer ou les modérateurs : <code>!boss 6</code>.</p><details><summary>Détenteurs de la récompense (${h.length})</summary><p>${h.map(u=>`<a href="${link(u)}">${esc(u)}</a>`).join(' · ')||'Aucun'}</p></details></div><div class="boss-reward"><h4>Récompense</h4><button class="reward" data-card="${c.id}"><img loading="lazy" src="${esc(c.image)}" alt="${esc(c.name)}"></button><strong>${esc(c.name)}</strong><p><b>25 %</b> par victoire · tirage collectif</p><small>${h.length} détenteur(s)</small></div></article>`);bindCards(el)}
 function renderAstrarqueGuide(el){el.insertAdjacentHTML('beforeend',`<section class="panel"><h3>L’Astrarque — Raid nº 6</h3><p><code>!boss 6</code> — invocation réservée au streamer et aux modérateurs.</p><p><code>!attaquer [numéro]</code> — uniquement #85 ou #144 à #155, si possédée. Une carte par joueur. Astrales originelles : 2 000 ATQ / 1 800 PV. Symon Absolu : 3 000 ATQ / 3 500 PV. Aucune perte de carte.</p><p>Après chaque victoire, un tirage collectif à 25 % attribue Terres Englouties à tous les participants qui ne la possèdent pas encore. En cas d’échec du tirage, personne ne reçoit la récompense.</p></section>`)}
+
+/* V6.3.3 — fragment secret du Grimoire */
+(function(){
+ const heading=document.querySelector('body > header > h1');
+ if(!heading)return;
+ const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
+ let node;
+ while((node=walker.nextNode())){
+  const match=/grimoire/i.exec(node.nodeValue);
+  if(!match)continue;
+  const offset=match.index+4;
+  const letter=node.splitText(offset);letter.splitText(1);
+  const trigger=document.createElement('span');
+  letter.parentNode.insertBefore(trigger,letter);trigger.appendChild(letter);
+  const ready=()=>Boolean((snapshot.zodiac||snapshot.dimension?.zodiac)?.clues?.['poissons:2']);
+  const reveal=()=>{
+   if(!ready())return;
+   const z=snapshot.zodiac||snapshot.dimension?.zodiac;
+   let dialog=document.getElementById('aub-secret-xiii');
+   if(!dialog){dialog=document.createElement('dialog');dialog.id='aub-secret-xiii';dialog.style.width='min(90vw,540px)';document.body.appendChild(dialog);}
+   dialog.replaceChildren();
+   const title=document.createElement('h2');title.textContent='Fragment interdit';
+   const fragment=document.createElement('p');fragment.textContent='Douze furent inscrits. Treize furent observés…';fragment.style.fontFamily='inherit';fragment.style.fontSize='1.2em';
+   const info=document.createElement('p');info.textContent=z.serpentaire?'Découvreur du Serpentaire : '+z.serpentaire.name:'!au-dela-des-douze';
+   const close=document.createElement('button');close.type='button';close.textContent='Refermer';close.addEventListener('click',()=>dialog.close());
+   dialog.append(title,fragment,info,close);if(!dialog.open)dialog.showModal();
+  };
+  trigger.addEventListener('click',reveal);
+  const sync=()=>{if(ready()){trigger.tabIndex=0;trigger.setAttribute('role','button');trigger.setAttribute('aria-label','O');}else{trigger.removeAttribute('tabindex');trigger.removeAttribute('role');trigger.removeAttribute('aria-label');}};
+  trigger.addEventListener('keydown',e=>{if(ready()&&(e.key==='Enter'||e.key===' ')){e.preventDefault();reveal();}});
+  new MutationObserver(sync).observe(document.getElementById('status'),{childList:true,subtree:true,characterData:true});sync();
+  break;
+ }
+})();
