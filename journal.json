@@ -330,5 +330,86 @@
     "title": "Fusion destructrice d’Aventa",
     "description": "",
     "card": "117"
+  },
+  {
+    "id": "z:gemeaux",
+    "at": 1797266146311,
+    "category": "zodiaque",
+    "who": "theaciz",
+    "title": "Mystère résolu : Gémeaux",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "146"
+  },
+  {
+    "id": "z:verseau",
+    "at": 1797268128849,
+    "category": "zodiaque",
+    "who": "chuinnocent",
+    "title": "Mystère résolu : Verseau",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "154"
+  },
+  {
+    "id": "z:cancer",
+    "at": 1797268250750,
+    "category": "zodiaque",
+    "who": "wlitw77",
+    "title": "Mystère résolu : Cancer",
+    "description": "Une carte originelle et une classique débloquée.",
+    "card": "147"
+  },
+  {
+    "id": "astral:chuinnocent:1",
+    "at": 1797268128849,
+    "category": "distinction",
+    "who": "chuinnocent",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "astral:theaciz:1",
+    "at": 1797266146311,
+    "category": "distinction",
+    "who": "theaciz",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "astral:wlitw77:1",
+    "at": 1797268250750,
+    "category": "distinction",
+    "who": "wlitw77",
+    "title": "Sceau Astral",
+    "description": "",
+    "card": ""
+  },
+  {
+    "id": "z:serpentaire",
+    "at": 1797267222839,
+    "category": "zodiaque",
+    "who": "arlequinhs",
+    "title": "Découverte du Serpentaire",
+    "description": "Découvreur du Serpentaire",
+    "card": "156"
+  },
+  {
+    "id": "z:blessing",
+    "at": 1797267222841,
+    "category": "zodiaque",
+    "who": "Absinnte · kazehs · LaTrentaine31 · le_symon · mikawete · pikendil · rawend2278 · theaciz",
+    "title": "Bénédiction des Étoiles",
+    "description": "8 bénéficiaires, 16 voyages, 2 extras (Absinnte et mikawete).",
+    "card": ""
+  },
+  {
+    "id": "z:complete",
+    "at": 1797268250750,
+    "category": "zodiaque",
+    "who": "wlitw77",
+    "title": "Les douze mystères résolus",
+    "description": "Les douze cartes classiques sont débloquées.",
+    "card": ""
   }
 ]
