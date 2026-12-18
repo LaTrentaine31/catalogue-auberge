@@ -94,5 +94,11 @@
     "opacity": 0.48,
     "position": "center center",
     "size": "cover"
+  },
+  "ic_spellitos": {
+    "image": "ic_spellitos.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
   }
 }
