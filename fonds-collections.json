@@ -1,9 +1,9 @@
 {
   "le_symon": {
     "image": "le_symon.webp",
-    "opacity": 0.6,
-    "position": "center 15%",
-    "size": "contain"
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
   },
   "latrentaine31": {
     "image": "latrentaine31.webp",
@@ -85,6 +85,12 @@
   },
   "univers": {
     "image": "univers.webp",
+    "opacity": 0.48,
+    "position": "center center",
+    "size": "cover"
+  },
+  "dienvost_hs": {
+    "image": "dienvost_hs.webp",
     "opacity": 0.48,
     "position": "center center",
     "size": "cover"
