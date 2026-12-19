@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T16:30:00.144Z",
+  "updated": "2026-12-19T09:00:19.023Z",
   "players": {
+    "absinnte": {
+      "evo-askombre": 1,
+      "evo-darkogivre": 1,
+      "evo-rawendeau": 1,
+      "evo-tormodjo": 2
+    },
+    "arlequinhs": {
+      "__starter": "evo-rawendeau",
+      "evo-absintille": 1,
+      "evo-acizillon": 1,
+      "evo-darkogivre": 1,
+      "evo-rawendeau": 1
+    },
+    "asko_hs": {
+      "evo-pikenpousse": 1
+    },
     "latrentaine31": {
       "__arenaAt": 1797524356667,
       "__arenaUnlocked": 2,
@@ -12,16 +28,50 @@
         }
       },
       "__evolutionAt": 1797491344174,
+      "__pvpAt": 1797664471519,
       "__starter": "evo-pikenpousse",
       "__testPreparationV15": true,
+      "evo-acizillon": 2,
+      "evo-askombre": 1,
+      "evo-darkogivre": 1,
+      "evo-deadpoussin": 1,
+      "evo-kazephyr": 1,
       "evo-pandamoka": 1,
       "evo-pikendril": 1,
-      "evo-pikenpousse": 1,
+      "evo-pikenpousse": 2,
       "evo-sylvarion": 1,
       "evo-welspark": 1
+    },
+    "pikendil": {
+      "__pvpAt": 1797664471519,
+      "__starter": "evo-pikenpousse",
+      "evo-chuilune": 1,
+      "evo-pandamoka": 1,
+      "evo-trentachat": 1
+    },
+    "rawend2278": {
+      "__starter": "evo-rawendeau",
+      "evo-acizillon": 2,
+      "evo-deadpoussin": 1,
+      "evo-kazephyr": 1,
+      "evo-mikaroc": 1,
+      "evo-pandamoka": 1,
+      "evo-rawendeau": 1,
+      "evo-yovalarve": 2
     }
   },
   "arenaFirst": {},
   "leagueFirst": null,
-  "pvp": {}
+  "pvp": {
+    "latrentaine31": {
+      "draws": 0,
+      "losses": 0,
+      "wins": 1
+    },
+    "pikendil": {
+      "draws": 0,
+      "losses": 1,
+      "wins": 0
+    }
+  }
 }
