@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20T16:39:03.334Z",
+  "updated": "2026-12-20T23:39:32.359Z",
   "players": {
     "absinnte": {
-      "__forestAt": 1797772652857,
+      "__forestAt": 1797804027225,
       "__forestStock": [
-        5,
-        1,
+        4,
+        0,
         1
       ],
-      "evo-askombre": 1,
+      "evo-askombre": 2,
       "evo-darkogivre": 2,
       "evo-laoidelle": 2,
       "evo-pikenpousse": 1,
@@ -17,24 +17,34 @@
       "evo-tormodjo": 2
     },
     "arlequinhs": {
+      "__forestAt": 1797808562454,
       "__forestStock": [
-        5,
+        3,
         0,
-        1
+        2
       ],
       "__starter": "evo-rawendeau",
       "evo-absintille": 1,
       "evo-acizillon": 1,
-      "evo-chuilune": 1,
+      "evo-chuilune": 2,
       "evo-darkogivre": 2,
-      "evo-kazephyr": 2,
-      "evo-rawendeau": 1
+      "evo-deadpoussin": 1,
+      "evo-kazephyr": 3,
+      "evo-laoidelle": 1,
+      "evo-matpature": 1,
+      "evo-mikaroc": 1,
+      "evo-rawendeau": 2,
+      "evo-spelldraco": 1,
+      "evo-tormodjo": 1
     },
     "asko_hs": {
       "evo-pikenpousse": 1
     },
     "biibich3": {
       "evo-rawendeau": 1
+    },
+    "charliie013": {
+      "evo-acizillon": 1
     },
     "chuinnocent": {
       "__forestAt": 1797775114234,
@@ -45,10 +55,27 @@
       ]
     },
     "dienvost_hs": {
+      "__forestAt": 1797809389285,
+      "__forestStock": [
+        4,
+        7,
+        0
+      ],
       "__starter": "evo-pikenpousse",
-      "evo-chuilune": 1,
+      "evo-acizillon": 2,
+      "evo-arlequifer": 1,
+      "evo-askombre": 1,
+      "evo-chuilune": 2,
+      "evo-kazephyr": 1,
+      "evo-laoidelle": 3,
+      "evo-pandamoka": 2,
       "evo-pikenpousse": 2,
-      "evo-welspark": 1
+      "evo-rawendeau": 2,
+      "evo-spelldraco": 1,
+      "evo-tormodjo": 2,
+      "evo-tormodkai": 1,
+      "evo-welspark": 2,
+      "evo-yovalarve": 1
     },
     "latrentaine31": {
       "__arenaAt": 1797524356667,
@@ -61,16 +88,17 @@
         }
       },
       "__evolutionAt": 1797491344174,
-      "__forestAt": 1797781637249,
+      "__forestAt": 1797809209448,
       "__forestStock": [
-        14,
+        13,
         0,
-        1
+        0
       ],
       "__pvpAt": 1797664471519,
       "__starter": "evo-pikenpousse",
       "__testPreparationV15": true,
-      "evo-acizillon": 2,
+      "evo-absintille": 1,
+      "evo-acizillon": 3,
       "evo-askombre": 2,
       "evo-darkogivre": 1,
       "evo-deadpoussin": 1,
@@ -122,11 +150,11 @@
       "evo-yovalarve": 1
     },
     "pikendil": {
-      "__forestAt": 1797782032293,
+      "__forestAt": 1797800810953,
       "__forestStock": [
-        0,
-        6,
-        0
+        4,
+        8,
+        2
       ],
       "__pvpAt": 1797664471519,
       "__starter": "evo-pikenpousse",
@@ -137,34 +165,42 @@
       "evo-chuilune": 2,
       "evo-kazephyr": 1,
       "evo-pandamoka": 1,
-      "evo-shockito": 1,
+      "evo-shockito": 2,
+      "evo-spelldraco": 1,
       "evo-tormodjo": 2,
       "evo-trentachat": 1,
       "evo-yovalarve": 1
     },
     "rawend2278": {
       "__evolutionAt": 1797780993100,
-      "__forestAt": 1797784534271,
+      "__forestAt": 1797809370758,
       "__forestStock": [
         0,
-        3,
+        4,
         3
       ],
       "__starter": "evo-rawendeau",
       "evo-absintille": 1,
       "evo-acizembrase": 1,
+      "evo-acizillon": 1,
       "evo-arlequifer": 1,
       "evo-askombre": 3,
-      "evo-darkogivre": 1,
-      "evo-deadpoussin": 2,
+      "evo-chuilune": 2,
+      "evo-darkogivre": 2,
+      "evo-deadpoussin": 3,
       "evo-kazephyr": 2,
       "evo-mikaroc": 1,
       "evo-mikatitan": 1,
       "evo-pandamoka": 2,
       "evo-pikenpousse": 1,
-      "evo-rawendeau": 2,
+      "evo-rawendeau": 3,
+      "evo-shockito": 1,
+      "evo-tormodkai": 1,
+      "evo-trentachat": 1,
       "evo-welspark": 2,
-      "evo-yovalarve": 2
+      "evo-wilibond": 1,
+      "evo-wilidunk": 1,
+      "evo-yovalarve": 3
     },
     "theaciz": {
       "evo-chuilune": 1
