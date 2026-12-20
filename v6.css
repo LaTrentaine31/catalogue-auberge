@@ -106,3 +106,4 @@ body.personal-art #home-art{background-size:100% 100%,var(--personal-size,contai
   #content #cards.collection-folds .card small {font-size:11px;line-height:1.25;}
   #content #cards.collection-folds .card .quantity {white-space:nowrap;max-width:100%;font-size:12px;padding:5px 8px;margin-top:8px;}
 }
+.rank-top td{font-weight:600}.rank-1{background:#b58b2426;color:#f4d16e}.rank-2{background:#b8c5d518;color:#d6e0ed}.rank-3{background:#bb794222;color:#dca779}.rank-4,.rank-5{background:#bfa45c13;color:#d9c38b}.rank-top a{color:inherit}.rank-up{color:#62d68d}.rank-down{color:#f27777}.rank-new{color:#85baf1}.command-example code{overflow-wrap:anywhere;min-width:0}
