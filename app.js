@@ -118,12 +118,14 @@ let personalBackgrounds={"le_symon": {"image": "le_symon.webp", "opacity": 0.6, 
 function fitHomeArt(){
  const grid=$('cards'), home=(page==='catalogue'&&!!grid)||page==='accueil';
  const universe=['cosmos','voyages','bosses'].includes(page);
- const entry=universe?personalBackgrounds.univers:page==='collections'&&grid&&user&&Object.hasOwn(personalBackgrounds,user)?personalBackgrounds[user]:null;
+ const dedicatedArt={exception:'fond-exception.webp',voyages:'fond-voyages-mysteres.webp',cosmos:'fond-extensions-minisets.webp',bosses:'fond-boss.webp'};
+ const ownArt=page==='collections'&&grid&&String(user).toLowerCase()==='latrentaine31';
+ const entry=ownArt?{image:'gardien-auberge-gelee.webp',opacity:.48,position:'center center',size:'cover'}:Object.hasOwn(dedicatedArt,page)?{image:dedicatedArt[page],opacity:.48,position:'center center',size:'cover'}:universe?personalBackgrounds.univers:page==='collections'&&grid&&user&&Object.hasOwn(personalBackgrounds,user)?personalBackgrounds[user]:null;
  const personal=!!(entry&&typeof entry.image==='string'&&/^(?:fonds\/)?[a-z0-9_-]+\.webp$/i.test(entry.image));
  const body=document.body, style=body.style;
  body.classList.toggle('home',home);body.classList.toggle('personal-art',personal);
  if(home||personal)style.setProperty('--home-height',(personal?Math.min(650,window.innerWidth*.55):Math.min(650,window.innerWidth*.55))+'px');
- if(personal){style.setProperty('--personal-image',`url("${entry.image}")`);style.setProperty('--personal-opacity',String(Math.max(.25,Math.min(.85,Number(entry.opacity)||.5))));style.setProperty('--personal-position',entry.position||'center top');style.setProperty('--personal-size','contain');}
+ if(personal){style.setProperty('--personal-image',`url("${entry.image}")`);style.setProperty('--personal-opacity',String(Math.max(.25,Math.min(.85,Number(entry.opacity)||.5))));style.setProperty('--personal-position',entry.position||'center top');style.setProperty('--personal-size',(ownArt||Object.hasOwn(dedicatedArt,page))?'cover':'contain');}
  else for(const key of ['--personal-image','--personal-opacity','--personal-position','--personal-size'])style.removeProperty(key);
 }
 const homeObserver=new ResizeObserver(fitHomeArt);homeObserver.observe(document.querySelector('header'));homeObserver.observe(document.querySelector('main'));new MutationObserver(fitHomeArt).observe($('content'),{childList:true,subtree:true});window.addEventListener('resize',fitHomeArt);window.addEventListener('hashchange',()=>requestAnimationFrame(fitHomeArt));fitHomeArt();
