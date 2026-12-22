@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:39:32.359Z",
+  "updated": "2026-12-22T17:21:15.533Z",
   "players": {
     "absinnte": {
       "1": 4,
@@ -309,6 +309,7 @@
       "148": 1,
       "151": 1,
       "156": 1,
+      "160": 1,
       "absinte2": 1,
       "auberge": 1,
       "absinte3": 1,
@@ -638,7 +639,8 @@
       "136": 2,
       "138": 3,
       "139": 3,
-      "141": 1
+      "141": 1,
+      "159": 1
     },
     "dragondefeustreamsnipe": {
       "15": 1
@@ -938,14 +940,14 @@
       "9": 8,
       "10": 17,
       "11": 25,
-      "12": 21,
+      "12": 6,
       "13": 8,
       "14": 21,
       "15": 17,
       "16": 8,
       "17": 20,
       "18": 11,
-      "19": 3,
+      "19": 2,
       "20": 4,
       "21": 2,
       "22": 28,
@@ -976,7 +978,7 @@
       "47": 7,
       "48": 6,
       "49": 1,
-      "50": 5,
+      "50": 4,
       "51": 8,
       "52": 10,
       "53": 9,
@@ -1024,7 +1026,7 @@
       "99": 1,
       "101": 3,
       "102": 8,
-      "103": 6,
+      "103": 1,
       "104": 5,
       "105": 4,
       "106": 4,
@@ -1036,7 +1038,6 @@
       "112": 2,
       "113": 1,
       "114": 4,
-      "115": 3,
       "116": 1,
       "118": 3,
       "119": 2,
@@ -1062,6 +1063,7 @@
       "142": 2,
       "143": 1,
       "153": 1,
+      "158": 1,
       "absinte2": 1,
       "auberge": 1,
       "absinte3": 1,
@@ -1661,6 +1663,7 @@
       "143": 5,
       "149": 1,
       "155": 1,
+      "158": 1,
       "absinte2": 1,
       "auberge": 1,
       "absinte3": 1,
@@ -2244,7 +2247,6 @@
       "lastTrade": 1796666774574,
       "trades": 3
     },
-    "clamshs": {},
     "demeos69": {
       "fusions": 2
     },
@@ -2284,7 +2286,6 @@
     "jordybala": {
       "wins": 1
     },
-    "justestyx": {},
     "kazehs": {},
     "latrentaine31": {
       "bosses": [
@@ -2306,7 +2307,6 @@
       "wins": 1
     },
     "legendaires": {},
-    "lumivarr": {},
     "magic3835": {},
     "magikhaos": {},
     "marlisht019": {},
@@ -2317,22 +2317,16 @@
       ],
       "fusions": 25
     },
-    "menzow_": {},
     "mikawete": {
       "fusions": 29,
       "lastTrade": 1797710829749,
       "trades": 12
     },
-    "minatobelka": {},
     "mon_vier": {},
-    "mrmorse0": {},
     "nain_portequoi": {},
     "nscontroll": {},
-    "nymeriah2595": {},
     "o932865147": {},
-    "opponent123": {},
     "papinsarai": {},
-    "pheno08": {},
     "pikendil": {
       "bosses": [
         1,
@@ -2347,7 +2341,6 @@
       "trades": 59,
       "wins": 25
     },
-    "prof__h": {},
     "ptorll22445533": {},
     "rawend2278": {
       "bosses": [
@@ -2364,10 +2357,7 @@
       "wins": 37
     },
     "redpanda_4248": {},
-    "robocope_hs": {},
-    "seigneurxor": {},
     "sonata_glhf": {},
-    "testuser": {},
     "the_ekmeister": {},
     "the_taf": {},
     "theaciz": {
@@ -2378,20 +2368,13 @@
       ],
       "fusions": 7
     },
-    "tiiflonx": {},
     "tormod0304": {},
     "trostyman": {},
-    "ulquiorrattvfr": {},
-    "valshekyrie": {},
-    "welshefft13": {},
     "wlitw77": {
       "fusions": 3,
       "lastTrade": 1797669642960,
       "trades": 4
-    },
-    "yova_hs": {},
-    "yovanox": {},
-    "zeusbreton9": {}
+    }
   },
   "progressAvailable": true,
   "bosses": [
