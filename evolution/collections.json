@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:39:32.359Z",
+  "updated": "2026-12-22T17:21:15.533Z",
   "players": {
     "absinnte": {
       "__forestAt": 1797804027225,
@@ -17,6 +17,7 @@
       "evo-tormodjo": 2
     },
     "arlequinhs": {
+      "__exclusiveGift160": true,
       "__forestAt": 1797808562454,
       "__forestStock": [
         3,
@@ -55,6 +56,7 @@
       ]
     },
     "dienvost_hs": {
+      "__exclusiveGift159": true,
       "__forestAt": 1797809389285,
       "__forestStock": [
         4,
@@ -88,12 +90,13 @@
         }
       },
       "__evolutionAt": 1797491344174,
-      "__forestAt": 1797809209448,
+      "__forestAt": 1797837852955,
       "__forestStock": [
-        13,
+        12,
         0,
         0
       ],
+      "__forestVisits": 3,
       "__pvpAt": 1797664471519,
       "__starter": "evo-pikenpousse",
       "__testPreparationV15": true,
@@ -104,9 +107,10 @@
       "evo-deadpoussin": 1,
       "evo-kazephyr": 3,
       "evo-laoidelle": 1,
+      "evo-mikatitan": 1,
       "evo-pandamoka": 1,
       "evo-pikendril": 1,
-      "evo-pikenpousse": 2,
+      "evo-pikenpousse": 1,
       "evo-rawendeau": 1,
       "evo-shockfoudre": 1,
       "evo-shockito": 1,
@@ -150,6 +154,7 @@
       "evo-yovalarve": 1
     },
     "pikendil": {
+      "__exclusiveGift158": true,
       "__forestAt": 1797800810953,
       "__forestStock": [
         4,
