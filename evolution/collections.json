@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:21:15.533Z",
+  "updated": "2026-12-23T07:05:42.045Z",
   "players": {
     "absinnte": {
       "__forestAt": 1797804027225,
@@ -78,6 +78,9 @@
       "evo-tormodkai": 1,
       "evo-welspark": 2,
       "evo-yovalarve": 1
+    },
+    "ic_spellitos": {
+      "__exclusiveGift161": true
     },
     "latrentaine31": {
       "__arenaAt": 1797524356667,
