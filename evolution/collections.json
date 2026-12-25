@@ -102,6 +102,8 @@
       "__exclusiveGift161": true
     },
     "latrentaine31": {
+      "__altarAt2": 1798172773901,
+      "__altarAt3": 1798172784213,
       "__arenaAt": 1797524356667,
       "__arenaUnlocked": 2,
       "__arenas": {
@@ -122,7 +124,9 @@
       "__pvpAt": 1797664471519,
       "__starter": "evo-pikenpousse",
       "__testPreparationV15": true,
+      "evo-absintenebre": 1,
       "evo-absintille": 1,
+      "evo-acizembrase": 1,
       "evo-acizillon": 3,
       "evo-askombre": 2,
       "evo-darkogivre": 1,
@@ -137,6 +141,7 @@
       "evo-shockfoudre": 1,
       "evo-shockito": 1,
       "evo-sylvarion": 1,
+      "evo-trentachat": 1,
       "evo-welspark": 1,
       "evo-welthunder": 1,
       "evo-wilibond": 1
@@ -269,5 +274,5 @@
       "wins": 0
     }
   },
-  "updated": "2026-12-24T23:19:30.498Z"
+  "updated": "2026-12-25T07:01:21.348Z"
 }
