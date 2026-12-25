@@ -101,9 +101,12 @@
     "ic_spellitos": {
       "__exclusiveGift161": true
     },
+    "kazehs": {
+      "__exclusiveGift162": true
+    },
     "latrentaine31": {
       "__altarAt2": 1798172773901,
-      "__altarAt3": 1798172784213,
+      "__altarAt3": 1798183223641,
       "__arenaAt": 1797524356667,
       "__arenaUnlocked": 2,
       "__arenas": {
@@ -132,6 +135,7 @@
       "evo-darkogivre": 1,
       "evo-deadpoussin": 1,
       "evo-kazephyr": 3,
+      "evo-kazestorm": 1,
       "evo-laoidelle": 1,
       "evo-mikatitan": 1,
       "evo-pandamoka": 1,
@@ -274,5 +278,5 @@
       "wins": 0
     }
   },
-  "updated": "2026-12-25T07:01:21.348Z"
+  "updated": "2026-12-25T16:02:22.295Z"
 }
