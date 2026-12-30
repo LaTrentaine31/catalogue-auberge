@@ -255,3 +255,12 @@ function foldCommandGroups53(el){
  for(const [icon,title,names] of groups)wrap(icon,title,names.map(find).filter(Boolean));for(const s of sections)if(s.parentElement===grid)wrap('✦',s.querySelector('h3')?.textContent||'Autres commandes',[s]);
  grid.classList.add('command-fold-grid53');
 }
+
+// Récompense permanente de collection : 57 cartes distinctes, hors Évolution.
+function aubReward57(u='') {
+ const n=u?Object.values(players[u]||{}).filter(v=>Number(v)>0).length:0;
+ const reached=n>=57;
+ return `<section class="panel aub-reward57"><h3>✦ Entrez dans la légende de l’Auberge ✦</h3>${u?`<div class="aub-reward57-count">${Math.min(n,57)} / 57 cartes différentes</div><progress max="57" value="${Math.min(n,57)}" aria-label="Progression vers les récompenses"></progress><p>${reached?'Vous faites partie de la légende ! Palier atteint.':`Plus que ${57-n} cartes différentes pour débloquer vos récompenses !`}</p>`:`<div class="aub-reward57-count">57 cartes différentes</div><p>Réunissez 57 cartes différentes dans votre collection du TCG classique (hors extension II) et laissez votre empreinte dans l’univers de l’Auberge.</p>`}<div class="aub-reward57-items"><div><b>✧ Un fond personnalisé</b><p>Une collection aux couleurs de votre propre univers.</p></div><div><b>✦ Une carte à votre effigie</b><p>Devenez un personnage à part entière du TCG de l’Auberge.</p></div></div><small>Les doublons ne comptent pas. Les récompenses sont personnalisées par l’Auberge.</small></section>`;
+}
+const aubRenderBefore57=render;
+render=function(){aubRenderBefore57();const el=$('content');if(!el)return;if(page==='accueil'||page==='regles'){const h=el.querySelector('h2');if(h)h.insertAdjacentHTML('afterend',aubReward57());else el.insertAdjacentHTML('afterbegin',aubReward57());}else if(page==='collections'&&user){const m=el.querySelector('.metrics');if(m)m.insertAdjacentHTML('afterend',aubReward57(user));}};
