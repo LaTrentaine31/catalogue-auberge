@@ -117,10 +117,10 @@
       },
       "__evolutionAt": 1798789195302,
       "__exclusiveGift160": true,
-      "__forestAt": 1798793107252,
+      "__forestAt": 1798878384738,
       "__forestEncounter": {
-        "id": "evo-chuilune",
-        "until": 1798793167252,
+        "id": "evo-arlequifer",
+        "until": 1798878444738,
         "villain": false
       },
       "__forestStock": [
@@ -128,7 +128,7 @@
         0,
         0
       ],
-      "__forestVisits": 33,
+      "__forestVisits": 34,
       "__league": {
         "at": 1798632791612,
         "insignia": "insigne-evolution-absolue",
@@ -236,18 +236,13 @@
           "champion": "evo-sylvarion"
         }
       },
-      "__forestAt": 1798699689024,
-      "__forestEncounter": {
-        "id": "evo-yovaspic",
-        "until": 1798699749024,
-        "villain": false
-      },
+      "__forestAt": 1798875235392,
       "__forestStock": [
         5,
-        2,
+        1,
         0
       ],
-      "__forestVisits": 14,
+      "__forestVisits": 15,
       "__starter": "evo-pikenpousse",
       "evo-absintille": 1,
       "evo-chuiastral": 1,
@@ -262,9 +257,9 @@
       "evo-trentachat": 1
     },
     "dienvost_hs": {
-      "__altarAt2": 1798790033292,
-      "__arenaAt": 1798583471966,
-      "__arenaUnlocked": 5,
+      "__altarAt2": 1798879026387,
+      "__arenaAt": 1798879432143,
+      "__arenaUnlocked": 6,
       "__arenas": {
         "1": {
           "at": 1798234654053,
@@ -285,24 +280,29 @@
           "at": 1798583471966,
           "badge": "foudre",
           "champion": "evo-voltharion"
+        },
+        "5": {
+          "at": 1798877568383,
+          "badge": "infernal",
+          "champion": "evo-ignarok"
         }
       },
-      "__evolutionAt": 1798790354122,
+      "__evolutionAt": 1798877417894,
       "__exclusiveGift159": true,
-      "__forestAt": 1798789813923,
+      "__forestAt": 1798879184323,
       "__forestStock": [
-        8,
+        6,
         0,
         0
       ],
-      "__forestVisits": 21,
+      "__forestVisits": 23,
       "__starter": "evo-pikenpousse",
       "evo-absintenebre": 1,
-      "evo-absintille": 3,
+      "evo-absintille": 4,
       "evo-absintox": 1,
-      "evo-acizembrase": 2,
-      "evo-acizillon": 3,
-      "evo-arlequifer": 6,
+      "evo-acizembrase": 1,
+      "evo-acizferno": 1,
+      "evo-arlequifer": 3,
       "evo-arlequimetal": 1,
       "evo-askombre": 4,
       "evo-askorbeau": 1,
@@ -311,39 +311,43 @@
       "evo-darkoblizzard": 1,
       "evo-darkogivre": 3,
       "evo-deadphantome": 2,
-      "evo-deadpoussin": 8,
+      "evo-deadpoussin": 12,
       "evo-granithor": 1,
+      "evo-ignarok": 1,
       "evo-kazelame": 1,
-      "evo-kazephyr": 4,
+      "evo-kazephyr": 5,
       "evo-kazestorm": 1,
       "evo-laoidelia": 1,
       "evo-laoidelle": 4,
-      "evo-matpature": 7,
+      "evo-matpature": 3,
       "evo-matpismeuh": 1,
       "evo-mikaroc": 5,
       "evo-mikatitan": 2,
       "evo-nereissa": 1,
-      "evo-pandamoka": 9,
+      "evo-pandamoka": 6,
       "evo-pandarabica": 1,
       "evo-pikendril": 1,
+      "evo-pikenflore": 1,
       "evo-rawendeau": 1,
+      "evo-rawendeferlante": 1,
       "evo-rawendral": 1,
       "evo-shockfoudre": 1,
-      "evo-shockito": 2,
+      "evo-shockito": 3,
       "evo-shockvolt": 1,
       "evo-spelldraco": 2,
       "evo-spellhydra": 1,
       "evo-sylvarion": 1,
       "evo-tormodjo": 3,
       "evo-tormodkai": 1,
-      "evo-trentachat": 8,
+      "evo-trentachat": 10,
       "evo-trentanox": 1,
       "evo-trentasol": 1,
       "evo-voltharion": 1,
-      "evo-welspark": 5,
+      "evo-welspark": 9,
       "evo-welthunder": 1,
+      "evo-wilibond": 3,
       "evo-wilidunk": 1,
-      "evo-yovalarve": 3,
+      "evo-yovalarve": 4,
       "evo-yovaspic": 1
     },
     "hilkarion": {
@@ -416,8 +420,8 @@
     },
     "mikawete": {
       "__altarAt2": 1798701908297,
-      "__arenaAt": 1798793223433,
-      "__arenaUnlocked": 6,
+      "__arenaAt": 1798879044608,
+      "__arenaUnlocked": 7,
       "__arenas": {
         "1": {
           "at": 1798574622813,
@@ -443,6 +447,11 @@
           "at": 1798793223433,
           "badge": "infernal",
           "champion": "evo-ignarok"
+        },
+        "6": {
+          "at": 1798879044608,
+          "badge": "funebre",
+          "champion": "evo-morthelia"
         }
       },
       "__evolutionAt": 1798792598946,
@@ -454,7 +463,7 @@
       ],
       "__forestVisits": 9,
       "__starter": "evo-rawendeau",
-      "evo-absintille": 4,
+      "evo-absintille": 6,
       "evo-absintox": 1,
       "evo-acizferno": 1,
       "evo-arlequifer": 7,
@@ -464,7 +473,7 @@
       "evo-chuiastral": 1,
       "evo-chuilune": 5,
       "evo-darkoblizzard": 1,
-      "evo-darkogivre": 4,
+      "evo-darkogivre": 5,
       "evo-deadphantome": 1,
       "evo-deadpoussin": 9,
       "evo-granithor": 1,
@@ -477,12 +486,13 @@
       "evo-matpismeuh": 1,
       "evo-mikaroc": 11,
       "evo-mikatitan": 1,
+      "evo-morthelia": 1,
       "evo-nereissa": 1,
       "evo-pandamoka": 4,
       "evo-pandarabica": 1,
       "evo-pikendril": 1,
       "evo-pikenpousse": 2,
-      "evo-rawendeau": 4,
+      "evo-rawendeau": 5,
       "evo-rawendeferlante": 1,
       "evo-rawendral": 1,
       "evo-shockito": 3,
@@ -536,7 +546,7 @@
       "evo-yovalarve": 4
     },
     "rawend2278": {
-      "__altarAt2": 1798585642310,
+      "__altarAt2": 1798877717257,
       "__altarAt3": 1798575447105,
       "__arenaAt": 1798627990931,
       "__arenaUnlocked": 9,
@@ -590,18 +600,27 @@
         0
       ],
       "__forestVisits": 31,
-      "__leagueAt": 1798628764284,
+      "__league": {
+        "at": 1798877012393,
+        "insignia": "insigne-evolution-absolue",
+        "title": "Maître de l’Évolution",
+        "won": true
+      },
+      "__leagueAt": 1798877012393,
       "__starter": "evo-rawendeau",
+      "evo-absinte-absolue": 1,
       "evo-absintenebre": 1,
       "evo-absintille": 6,
       "evo-absintox": 2,
       "evo-acizembrase": 1,
       "evo-acizferno": 1,
       "evo-acizillon": 4,
+      "evo-aetherion": 1,
       "evo-arlequifer": 5,
       "evo-arlequimetal": 2,
       "evo-askombre": 4,
       "evo-askorbeau": 1,
+      "evo-astrelys": 1,
       "evo-chuiastral": 1,
       "evo-chuilune": 6,
       "evo-cryosthal": 1,
@@ -612,16 +631,18 @@
       "evo-drakhael": 1,
       "evo-granithor": 1,
       "evo-ignarok": 1,
+      "evo-kazelame": 1,
       "evo-kazephyr": 5,
       "evo-kazestorm": 1,
       "evo-laoidelia": 1,
-      "evo-laoidelle": 2,
+      "evo-laoidelle": 3,
       "evo-matpature": 1,
       "evo-matpismeuh": 1,
-      "evo-mikaroc": 7,
+      "evo-mikaroc": 8,
       "evo-mikatitan": 1,
       "evo-morthelia": 1,
       "evo-nereissa": 1,
+      "evo-nyxaris": 1,
       "evo-pandamoka": 2,
       "evo-pandarabica": 1,
       "evo-pikendril": 1,
@@ -641,6 +662,7 @@
       "evo-trentachat": 4,
       "evo-trentanox": 1,
       "evo-trentasol": 1,
+      "evo-varkhan": 1,
       "evo-voltharion": 1,
       "evo-welspark": 6,
       "evo-welthunder": 1,
@@ -704,5 +726,5 @@
       "wins": 0
     }
   },
-  "updated": "2027-01-01T08:55:01.163Z"
+  "updated": "2027-01-02T09:01:59.680Z"
 }
